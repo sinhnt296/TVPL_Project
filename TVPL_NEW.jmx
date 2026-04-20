@@ -5,6 +5,8 @@
       <elementProp name="TestPlan.user_defined_variables" elementType="Arguments" guiclass="ArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
         <collectionProp name="Arguments.arguments"/>
       </elementProp>
+      <boolProp name="TestPlan.functional_mode">false</boolProp>
+      <boolProp name="TestPlan.serialize_threadgroups">false</boolProp>
     </TestPlan>
     <hashTree>
       <Arguments guiclass="ArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
@@ -32,7 +34,7 @@
         </collectionProp>
       </Arguments>
       <hashTree/>
-      <ConfigTestElement guiclass="HttpDefaultsGui" testclass="ConfigTestElement" testname="HTTP Request Defaults" enabled="true">
+      <ConfigTestElement guiclass="HttpDefaultsGui" testclass="ConfigTestElement" testname="HTTP Request Defaults">
         <stringProp name="HTTPSampler.domain">thuvienphapluat.vn</stringProp>
         <stringProp name="HTTPSampler.protocol">https</stringProp>
         <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
@@ -44,7 +46,7 @@
       <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="CSV Data Set Config">
         <stringProp name="delimiter">,</stringProp>
         <stringProp name="fileEncoding"></stringProp>
-        <stringProp name="filename">C:/Documents/Performace Testing/User1.csv</stringProp>
+        <stringProp name="filename">User1.csv</stringProp>
         <boolProp name="ignoreFirstLine">false</boolProp>
         <boolProp name="quotedData">false</boolProp>
         <boolProp name="recycle">true</boolProp>
@@ -59,7 +61,7 @@
         <boolProp name="CookieManager.controlledByThreadGroup">false</boolProp>
       </CookieManager>
       <hashTree/>
-      <ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="Thread Group">
+      <ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="Thread Group" enabled="true">
         <intProp name="ThreadGroup.num_threads">2</intProp>
         <intProp name="ThreadGroup.ramp_time">1</intProp>
         <boolProp name="ThreadGroup.same_user_on_next_iteration">true</boolProp>
@@ -76,7 +78,7 @@
             <boolProp name="TransactionController.includeTimers">false</boolProp>
           </TransactionController>
           <hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="897 - /page/profile.aspx ()">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="897 - /page/profile.aspx ()" enabled="true">
               <stringProp name="TestPlan.comments">Detected the start of a redirect chain</stringProp>
               <stringProp name="HTTPSampler.port">443</stringProp>
               <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
@@ -233,7 +235,7 @@
               </HeaderManager>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="899 - /page/login.aspx ()">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="899 - /page/login.aspx ()" enabled="true">
               <stringProp name="HTTPSampler.port">443</stringProp>
               <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
               <stringProp name="HTTPSampler.path">/page/login.aspx</stringProp>
@@ -6261,7 +6263,7 @@
               </HeaderManager>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1092 - /page/ajaxcontroler.aspx ()">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1092 - /page/ajaxcontroler.aspx ()" enabled="true">
               <stringProp name="HTTPSampler.port">443</stringProp>
               <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
               <stringProp name="HTTPSampler.path">/page/ajaxcontroler.aspx</stringProp>
@@ -6350,7 +6352,7 @@
               </HeaderManager>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1094 - /page/ajaxcontroler.aspx ()">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1094 - /page/ajaxcontroler.aspx ()" enabled="true">
               <stringProp name="HTTPSampler.port">443</stringProp>
               <stringProp name="HTTPSampler.contentEncoding">utf-8</stringProp>
               <stringProp name="HTTPSampler.path">/page/ajaxcontroler.aspx</stringProp>
@@ -6435,7 +6437,7 @@
               </HeaderManager>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1095 - / ()">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1095 - / ()" enabled="true">
               <stringProp name="HTTPSampler.port">443</stringProp>
               <stringProp name="HTTPSampler.contentEncoding">utf-8</stringProp>
               <stringProp name="HTTPSampler.path">/</stringProp>
@@ -8309,7 +8311,7 @@
               </HeaderManager>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1158 - /f/AGSKWxWwFh-uSUEtqAMUetD7e556LE5c8DbPq88NqFAXFVWQOpKVu9qtme3XaCxw3LtzqzC-oqhRbyZI48-UoCzNoMexTI6Umi-7m7rDQfmII_R8fWn2NMA1eeeqgy_qPyNxVwrlPcj2mw== ()">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1158 - /f/AGSKWxWwFh-uSUEtqAMUetD7e556LE5c8DbPq88NqFAXFVWQOpKVu9qtme3XaCxw3LtzqzC-oqhRbyZI48-UoCzNoMexTI6Umi-7m7rDQfmII_R8fWn2NMA1eeeqgy_qPyNxVwrlPcj2mw== ()" enabled="true">
               <stringProp name="HTTPSampler.domain">fundingchoicesmessages.google.com</stringProp>
               <stringProp name="HTTPSampler.port">443</stringProp>
               <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
@@ -8372,7 +8374,7 @@
               </HeaderManager>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1151 - /ziEKy9BDjXUNvVyoVOtCNkLwWhqqPCMPmOOjTPZlYkfiexi3-ZRFO7YEH7mCRYuh1S4TWl2aJznhMq62lPaL1CKWb7nikNcnB3U3_7B8c8omJnnz46_aqnZoQSFkt6l03m7nLTjNYxBXasMmM_7VslauAwyvStm-V0xgWeCV8oe1ZAOeuN0VUx9o3ctrUaSO8RBRDO0gbbvVH4DlbqIiJyUqcwgC_tuYOrnYY5YUgNtbB6PDkaPcrq5ZB4PX__rU-T0URJWDNQU4PX2R2i1kndqJSXk7OZFH6OdbJnnPIv29FTrFV5LQzjgYi6BO6MAxs6DlILtJry2HmdZO72tLQSzxF3fXpVXUDgKwgYp9axaJWjEJFAtDGzjUeONO-wvoXiYPYdkVRWKXn2C0-Kwirw9qpTzfqrJtjatvrt2wNVjFjb9QA ()">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1151 - /ziEKy9BDjXUNvVyoVOtCNkLwWhqqPCMPmOOjTPZlYkfiexi3-ZRFO7YEH7mCRYuh1S4TWl2aJznhMq62lPaL1CKWb7nikNcnB3U3_7B8c8omJnnz46_aqnZoQSFkt6l03m7nLTjNYxBXasMmM_7VslauAwyvStm-V0xgWeCV8oe1ZAOeuN0VUx9o3ctrUaSO8RBRDO0gbbvVH4DlbqIiJyUqcwgC_tuYOrnYY5YUgNtbB6PDkaPcrq5ZB4PX__rU-T0URJWDNQU4PX2R2i1kndqJSXk7OZFH6OdbJnnPIv29FTrFV5LQzjgYi6BO6MAxs6DlILtJry2HmdZO72tLQSzxF3fXpVXUDgKwgYp9axaJWjEJFAtDGzjUeONO-wvoXiYPYdkVRWKXn2C0-Kwirw9qpTzfqrJtjatvrt2wNVjFjb9QA ()" enabled="true">
               <stringProp name="HTTPSampler.domain">aj1559.online</stringProp>
               <stringProp name="HTTPSampler.port">443</stringProp>
               <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
@@ -8659,7 +8661,7 @@
               </HeaderManager>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1162 - /ajaxcontroler.aspx ()">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1162 - /ajaxcontroler.aspx ()" enabled="true">
               <stringProp name="HTTPSampler.domain">addlog.${host}</stringProp>
               <stringProp name="HTTPSampler.port">443</stringProp>
               <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
@@ -8827,7 +8829,7 @@
               </HeaderManager>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1163 - /pagead/sodar ()">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1163 - /pagead/sodar ()" enabled="true">
               <stringProp name="HTTPSampler.domain">pagead2.googlesyndication.com</stringProp>
               <stringProp name="HTTPSampler.port">443</stringProp>
               <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
@@ -8918,7 +8920,7 @@
               </HeaderManager>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1166 - /el/AGSKWxV0g9UPW1iQcxvnk-gFleLCY7iU8qPhnKq60t3skeoCZWkLLw8vIDgdapRMz0kdYE0jG8zzslMXkzzusGe-YwZ6joTq_9Kb3JEMAySJuop199mXpu8mBouqvKFUXS5Eh6H6tMk4Ew== ()">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1166 - /el/AGSKWxV0g9UPW1iQcxvnk-gFleLCY7iU8qPhnKq60t3skeoCZWkLLw8vIDgdapRMz0kdYE0jG8zzslMXkzzusGe-YwZ6joTq_9Kb3JEMAySJuop199mXpu8mBouqvKFUXS5Eh6H6tMk4Ew== ()" enabled="true">
               <stringProp name="HTTPSampler.domain">fundingchoicesmessages.google.com</stringProp>
               <stringProp name="HTTPSampler.port">443</stringProp>
               <stringProp name="HTTPSampler.contentEncoding">utf-8</stringProp>
@@ -9788,7 +9790,7 @@
               </HeaderManager>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1178 - /page/profile.aspx ()">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1178 - /page/profile.aspx ()" enabled="true">
               <stringProp name="HTTPSampler.port">443</stringProp>
               <stringProp name="HTTPSampler.contentEncoding">utf-8</stringProp>
               <stringProp name="HTTPSampler.path">/page/profile.aspx</stringProp>
@@ -9801,7 +9803,7 @@
               </elementProp>
             </HTTPSamplerProxy>
             <hashTree>
-              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager">
+              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
                 <collectionProp name="HeaderManager.headers">
                   <elementProp name="Sec-Fetch-Mode" elementType="Header">
                     <stringProp name="Header.name">Sec-Fetch-Mode</stringProp>
@@ -9851,7 +9853,7 @@
               </HeaderManager>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1180 - /cdn-cgi/rum? ()">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1180 - /cdn-cgi/rum? ()" enabled="true">
               <stringProp name="HTTPSampler.port">443</stringProp>
               <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
               <stringProp name="HTTPSampler.path">/cdn-cgi/rum?</stringProp>
@@ -9870,7 +9872,7 @@
               </elementProp>
             </HTTPSamplerProxy>
             <hashTree>
-              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager">
+              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
                 <collectionProp name="HeaderManager.headers">
                   <elementProp name="Sec-Fetch-Mode" elementType="Header">
                     <stringProp name="Header.name">Sec-Fetch-Mode</stringProp>
@@ -9920,7 +9922,7 @@
               </HeaderManager>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1214 - /g/collect?v=2&amp;tid=G-E8YMVYW6Y9&amp;gtm=45je64e1v9225010833za20gzb9224224258zd9224224258&amp;_p=1776330652894&amp;gcs=G1--&amp;gcd=13l3l3R3l5l1&amp;npa=0&amp;dma=0&amp;tcfd=10000&amp;ecid=1707977868&amp;_eu=AAAAAGQ&amp;cid=1126597843.1776313087&amp;frm=0&amp;pscdl=noapi&amp;rcb=7&amp;sr=1280x720&amp;ul=en-us&amp;_s=2&amp;tag_exp=0~115616986~115938465~115938468~117266401&amp;sid=1776330635&amp;sct=2&amp;seg=1&amp;dl=${scheme}%3A%2F%2Fthuvienphapluat.vn%2F&amp;dr=${scheme}%3A%2F%2Fthuvienphapluat.vn%2Fpage%2Flogin.aspx%3FReturnUrl%3D%252fpage%252fprofile.aspx&amp;dt=TH%C6%AF%20VI%E1%BB%86N%20PH%C3%81P%20LU%E1%BA%ACT%20_%20Tra%20c%E1%BB%A9u%2C%20N%E1%BA%AFm%20b%E1%BA%AFt%20Ph%C3%A1p%20Lu%E1%BA%ADt%20Vi%E1%BB%87t%20Nam&amp;en=user_engagement&amp;_et=1274&amp;tfd=4687 ()">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1214 - /g/collect?v=2&amp;tid=G-E8YMVYW6Y9&amp;gtm=45je64e1v9225010833za20gzb9224224258zd9224224258&amp;_p=1776330652894&amp;gcs=G1--&amp;gcd=13l3l3R3l5l1&amp;npa=0&amp;dma=0&amp;tcfd=10000&amp;ecid=1707977868&amp;_eu=AAAAAGQ&amp;cid=1126597843.1776313087&amp;frm=0&amp;pscdl=noapi&amp;rcb=7&amp;sr=1280x720&amp;ul=en-us&amp;_s=2&amp;tag_exp=0~115616986~115938465~115938468~117266401&amp;sid=1776330635&amp;sct=2&amp;seg=1&amp;dl=${scheme}%3A%2F%2Fthuvienphapluat.vn%2F&amp;dr=${scheme}%3A%2F%2Fthuvienphapluat.vn%2Fpage%2Flogin.aspx%3FReturnUrl%3D%252fpage%252fprofile.aspx&amp;dt=TH%C6%AF%20VI%E1%BB%86N%20PH%C3%81P%20LU%E1%BA%ACT%20_%20Tra%20c%E1%BB%A9u%2C%20N%E1%BA%AFm%20b%E1%BA%AFt%20Ph%C3%A1p%20Lu%E1%BA%ADt%20Vi%E1%BB%87t%20Nam&amp;en=user_engagement&amp;_et=1274&amp;tfd=4687 ()" enabled="true">
               <stringProp name="HTTPSampler.domain">analytics.google.com</stringProp>
               <stringProp name="HTTPSampler.port">443</stringProp>
               <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
@@ -9988,7 +9990,7 @@
               </HeaderManager>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1212 - /g/collect?v=2&amp;tid=G-PGVTRDMJGD&amp;gtm=45je64e1v898594458za200zd898594458&amp;_p=1776330652894&amp;gcs=G1--&amp;gcd=13l3l3R3l5l1&amp;npa=0&amp;dma=0&amp;tcfd=10000&amp;_eu=AAAAAGQ&amp;cid=1126597843.1776313087&amp;frm=0&amp;pscdl=noapi&amp;rcb=0&amp;sr=1280x720&amp;ul=en-us&amp;gaf=2&amp;_s=2&amp;tag_exp=0~115616985~115938465~115938468~117266400&amp;sid=1776330635&amp;sct=2&amp;seg=1&amp;dl=${scheme}%3A%2F%2Fthuvienphapluat.vn%2F&amp;dr=${scheme}%3A%2F%2Fthuvienphapluat.vn%2Fpage%2Flogin.aspx%3FReturnUrl%3D%252fpage%252fprofile.aspx&amp;dt=TH%C6%AF%20VI%E1%BB%86N%20PH%C3%81P%20LU%E1%BA%ACT%20_%20Tra%20c%E1%BB%A9u%2C%20N%E1%BA%AFm%20b%E1%BA%AFt%20Ph%C3%A1p%20Lu%E1%BA%ADt%20Vi%E1%BB%87t%20Nam&amp;en=user_engagement&amp;_et=1209&amp;tfd=4690 ()">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1212 - /g/collect?v=2&amp;tid=G-PGVTRDMJGD&amp;gtm=45je64e1v898594458za200zd898594458&amp;_p=1776330652894&amp;gcs=G1--&amp;gcd=13l3l3R3l5l1&amp;npa=0&amp;dma=0&amp;tcfd=10000&amp;_eu=AAAAAGQ&amp;cid=1126597843.1776313087&amp;frm=0&amp;pscdl=noapi&amp;rcb=0&amp;sr=1280x720&amp;ul=en-us&amp;gaf=2&amp;_s=2&amp;tag_exp=0~115616985~115938465~115938468~117266400&amp;sid=1776330635&amp;sct=2&amp;seg=1&amp;dl=${scheme}%3A%2F%2Fthuvienphapluat.vn%2F&amp;dr=${scheme}%3A%2F%2Fthuvienphapluat.vn%2Fpage%2Flogin.aspx%3FReturnUrl%3D%252fpage%252fprofile.aspx&amp;dt=TH%C6%AF%20VI%E1%BB%86N%20PH%C3%81P%20LU%E1%BA%ACT%20_%20Tra%20c%E1%BB%A9u%2C%20N%E1%BA%AFm%20b%E1%BA%AFt%20Ph%C3%A1p%20Lu%E1%BA%ADt%20Vi%E1%BB%87t%20Nam&amp;en=user_engagement&amp;_et=1209&amp;tfd=4690 ()" enabled="true">
               <stringProp name="HTTPSampler.domain">analytics.google.com</stringProp>
               <stringProp name="HTTPSampler.port">443</stringProp>
               <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
@@ -10056,7 +10058,7 @@
               </HeaderManager>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1216 - /g/collect?v=2&amp;tid=G-PGVTRDMJGD&amp;gtm=45je64e1v898594458za200zd898594458&amp;_p=1776330652894&amp;gcs=G1--&amp;gcd=13l3l3R3l5l1&amp;npa=0&amp;dma=0&amp;_eu=AAAAAGQ&amp;cid=1126597843.1776313087&amp;frm=0&amp;pscdl=noapi&amp;rcb=0&amp;sr=1280x720&amp;ul=en-us&amp;gaf=2&amp;_s=1&amp;tag_exp=0~115616985~115938465~115938468~117266400&amp;sid=1776330635&amp;sct=2&amp;seg=1&amp;dl=${scheme}%3A%2F%2Fthuvienphapluat.vn%2F&amp;dr=${scheme}%3A%2F%2Fthuvienphapluat.vn%2Fpage%2Flogin.aspx%3FReturnUrl%3D%252fpage%252fprofile.aspx&amp;dt=TH%C6%AF%20VI%E1%BB%86N%20PH%C3%81P%20LU%E1%BA%ACT%20_%20Tra%20c%E1%BB%A9u%2C%20N%E1%BA%AFm%20b%E1%BA%AFt%20Ph%C3%A1p%20Lu%E1%BA%ADt%20Vi%E1%BB%87t%20Nam&amp;en=page_view&amp;_ee=1&amp;tfd=4690 ()">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1216 - /g/collect?v=2&amp;tid=G-PGVTRDMJGD&amp;gtm=45je64e1v898594458za200zd898594458&amp;_p=1776330652894&amp;gcs=G1--&amp;gcd=13l3l3R3l5l1&amp;npa=0&amp;dma=0&amp;_eu=AAAAAGQ&amp;cid=1126597843.1776313087&amp;frm=0&amp;pscdl=noapi&amp;rcb=0&amp;sr=1280x720&amp;ul=en-us&amp;gaf=2&amp;_s=1&amp;tag_exp=0~115616985~115938465~115938468~117266400&amp;sid=1776330635&amp;sct=2&amp;seg=1&amp;dl=${scheme}%3A%2F%2Fthuvienphapluat.vn%2F&amp;dr=${scheme}%3A%2F%2Fthuvienphapluat.vn%2Fpage%2Flogin.aspx%3FReturnUrl%3D%252fpage%252fprofile.aspx&amp;dt=TH%C6%AF%20VI%E1%BB%86N%20PH%C3%81P%20LU%E1%BA%ACT%20_%20Tra%20c%E1%BB%A9u%2C%20N%E1%BA%AFm%20b%E1%BA%AFt%20Ph%C3%A1p%20Lu%E1%BA%ADt%20Vi%E1%BB%87t%20Nam&amp;en=page_view&amp;_ee=1&amp;tfd=4690 ()" enabled="true">
               <stringProp name="HTTPSampler.domain">analytics.google.com</stringProp>
               <stringProp name="HTTPSampler.port">443</stringProp>
               <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
@@ -10124,7 +10126,7 @@
               </HeaderManager>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1218 - /registimage.aspx ()">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1218 - /registimage.aspx ()" enabled="true">
               <stringProp name="HTTPSampler.port">443</stringProp>
               <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
               <stringProp name="HTTPSampler.path">/registimage.aspx</stringProp>
@@ -10179,7 +10181,7 @@
               </HeaderManager>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1223 - /ads/GetMaQuangCaoGAM ()">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1223 - /ads/GetMaQuangCaoGAM ()" enabled="true">
               <stringProp name="HTTPSampler.domain">json.${host}</stringProp>
               <stringProp name="HTTPSampler.port">443</stringProp>
               <stringProp name="HTTPSampler.contentEncoding">utf-8</stringProp>
@@ -12553,7 +12555,7 @@
               </HeaderManager>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1257 - /pagead/drt/ui ()">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1257 - /pagead/drt/ui ()" enabled="true">
               <stringProp name="TestPlan.comments">Detected the start of a redirect chain</stringProp>
               <stringProp name="HTTPSampler.domain">www.google.com</stringProp>
               <stringProp name="HTTPSampler.port">443</stringProp>
@@ -12934,7 +12936,7 @@
               </HeaderManager>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1262 - /pagead/adview ()">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1262 - /pagead/adview ()" enabled="true">
               <stringProp name="HTTPSampler.domain">securepubads.g.doubleclick.net</stringProp>
               <stringProp name="HTTPSampler.port">443</stringProp>
               <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
@@ -13669,7 +13671,7 @@
               </HeaderManager>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1274 - /pagead/sodar ()">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1274 - /pagead/sodar ()" enabled="true">
               <stringProp name="HTTPSampler.domain">pagead2.googlesyndication.com</stringProp>
               <stringProp name="HTTPSampler.port">443</stringProp>
               <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
@@ -14395,7 +14397,7 @@
               </HeaderManager>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1285 - /page/profile.aspx ()">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1285 - /page/profile.aspx ()" enabled="true">
               <stringProp name="HTTPSampler.port">443</stringProp>
               <stringProp name="HTTPSampler.contentEncoding">utf-8</stringProp>
               <stringProp name="HTTPSampler.path">/page/profile.aspx</stringProp>
@@ -14493,7 +14495,7 @@
               </elementProp>
             </HTTPSamplerProxy>
             <hashTree>
-              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager">
+              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
                 <collectionProp name="HeaderManager.headers">
                   <elementProp name="Sec-Fetch-Mode" elementType="Header">
                     <stringProp name="Header.name">Sec-Fetch-Mode</stringProp>
@@ -19015,7 +19017,7 @@ en=form_submit&amp;ep.form_id=aspnetForm&amp;ep.form_name=&amp;ep.form_destinati
           </elementProp>
         </HTTPSamplerProxy>
         <hashTree>
-          <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager">
+          <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
             <collectionProp name="HeaderManager.headers">
               <elementProp name="Sec-Fetch-Mode" elementType="Header">
                 <stringProp name="Header.name">Sec-Fetch-Mode</stringProp>
@@ -19065,7 +19067,7 @@ en=form_submit&amp;ep.form_id=aspnetForm&amp;ep.form_name=&amp;ep.form_destinati
           </HeaderManager>
           <hashTree/>
         </hashTree>
-        <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1095 - / ()">
+        <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="1095 - / ()" enabled="true">
           <stringProp name="HTTPSampler.port">443</stringProp>
           <stringProp name="HTTPSampler.contentEncoding">utf-8</stringProp>
           <stringProp name="HTTPSampler.path">/</stringProp>
@@ -19078,7 +19080,7 @@ en=form_submit&amp;ep.form_id=aspnetForm&amp;ep.form_name=&amp;ep.form_destinati
           </elementProp>
         </HTTPSamplerProxy>
         <hashTree>
-          <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager">
+          <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
             <collectionProp name="HeaderManager.headers">
               <elementProp name="Sec-Fetch-Mode" elementType="Header">
                 <stringProp name="Header.name">Sec-Fetch-Mode</stringProp>
@@ -19127,7 +19129,7 @@ en=form_submit&amp;ep.form_id=aspnetForm&amp;ep.form_name=&amp;ep.form_destinati
             </collectionProp>
           </HeaderManager>
           <hashTree/>
-          <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Response Assertion">
+          <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Response Assertion" enabled="true">
             <collectionProp name="Asserion.test_strings">
               <stringProp name="1956798698">Tài khoản\s*:\s*&lt;b&gt;&lt;font.*?&gt;\s*([\w\d]+)\s*&lt;\/font&gt;&lt;\/b&gt;</stringProp>
             </collectionProp>
@@ -19137,7 +19139,7 @@ en=form_submit&amp;ep.form_id=aspnetForm&amp;ep.form_name=&amp;ep.form_destinati
             <intProp name="Assertion.test_type">2</intProp>
           </ResponseAssertion>
           <hashTree/>
-          <JSR223PostProcessor guiclass="TestBeanGUI" testclass="JSR223PostProcessor" testname="JSR223 PostProcessor">
+          <JSR223PostProcessor guiclass="TestBeanGUI" testclass="JSR223PostProcessor" testname="JSR223 PostProcessor" enabled="true">
             <stringProp name="scriptLanguage">groovy</stringProp>
             <stringProp name="parameters"></stringProp>
             <stringProp name="filename"></stringProp>
@@ -19161,7 +19163,7 @@ log.info(&quot;===================================&quot;);</stringProp>
           </elementProp>
         </HTTPSamplerProxy>
         <hashTree>
-          <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager">
+          <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
             <collectionProp name="HeaderManager.headers">
               <elementProp name="Sec-Fetch-Mode" elementType="Header">
                 <stringProp name="Header.name">Sec-Fetch-Mode</stringProp>
@@ -19210,7 +19212,7 @@ log.info(&quot;===================================&quot;);</stringProp>
             </collectionProp>
           </HeaderManager>
           <hashTree/>
-          <RegexExtractor guiclass="RegexExtractorGui" testclass="RegexExtractor" testname="Regular Expression Extractor-VIEWSTATE">
+          <RegexExtractor guiclass="RegexExtractorGui" testclass="RegexExtractor" testname="Regular Expression Extractor-VIEWSTATE" enabled="true">
             <stringProp name="RegexExtractor.useHeaders">false</stringProp>
             <stringProp name="RegexExtractor.refname">VIEWSTATE</stringProp>
             <stringProp name="RegexExtractor.regex">id=&quot;__VIEWSTATE&quot;\s+value=&quot;(.+?)&quot; </stringProp>
@@ -19220,7 +19222,7 @@ log.info(&quot;===================================&quot;);</stringProp>
             <stringProp name="RegexExtractor.match_number">1</stringProp>
           </RegexExtractor>
           <hashTree/>
-          <RegexExtractor guiclass="RegexExtractorGui" testclass="RegexExtractor" testname="Regular Expression -VIEWSTATEGENERATOR">
+          <RegexExtractor guiclass="RegexExtractorGui" testclass="RegexExtractor" testname="Regular Expression -VIEWSTATEGENERATOR" enabled="true">
             <stringProp name="RegexExtractor.useHeaders">false</stringProp>
             <stringProp name="RegexExtractor.refname">VIEWSTATEGENERATOR</stringProp>
             <stringProp name="RegexExtractor.regex">id=&quot;__VIEWSTATEGENERATOR&quot;\s+value=&quot;([^&quot;]+?)&quot;</stringProp>
@@ -19230,7 +19232,7 @@ log.info(&quot;===================================&quot;);</stringProp>
             <stringProp name="RegexExtractor.match_number">1</stringProp>
           </RegexExtractor>
           <hashTree/>
-          <JSR223PostProcessor guiclass="TestBeanGUI" testclass="JSR223PostProcessor" testname="JSR223 PostProcessor">
+          <JSR223PostProcessor guiclass="TestBeanGUI" testclass="JSR223PostProcessor" testname="JSR223 PostProcessor" enabled="true">
             <stringProp name="cacheKey">true</stringProp>
             <stringProp name="filename"></stringProp>
             <stringProp name="parameters"></stringProp>
@@ -19340,7 +19342,7 @@ log.info(&quot;===================================&quot;);</stringProp>
           </elementProp>
         </HTTPSamplerProxy>
         <hashTree>
-          <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager">
+          <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
             <collectionProp name="HeaderManager.headers">
               <elementProp name="Sec-Fetch-Mode" elementType="Header">
                 <stringProp name="Header.name">Sec-Fetch-Mode</stringProp>
@@ -19399,7 +19401,7 @@ log.info(&quot;===================================&quot;);</stringProp>
           <hashTree/>
         </hashTree>
       </hashTree>
-      <ResultCollector guiclass="ViewResultsFullVisualizer" testclass="ResultCollector" testname="View Results Tree">
+      <ResultCollector guiclass="ViewResultsFullVisualizer" testclass="ResultCollector" testname="View Results Tree" enabled="true">
         <boolProp name="ResultCollector.error_logging">false</boolProp>
         <objProp>
           <name>saveConfig</name>
@@ -19482,7 +19484,7 @@ log.info(&quot;===================================&quot;);</stringProp>
         <stringProp name="ProxyControlGui.default_encoding">UTF-8</stringProp>
       </ProxyControl>
       <hashTree>
-        <ResultCollector guiclass="ViewResultsFullVisualizer" testclass="ResultCollector" testname="View Results Tree">
+        <ResultCollector guiclass="ViewResultsFullVisualizer" testclass="ResultCollector" testname="View Results Tree" enabled="true">
           <boolProp name="ResultCollector.error_logging">false</boolProp>
           <objProp>
             <name>saveConfig</name>
